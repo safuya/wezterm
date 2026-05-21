@@ -9,6 +9,7 @@ config.leader = {
 
 config.font_size = 12
 config.font = wezterm.font("MesloLGS NF")
+config.send_composed_key_when_left_alt_is_pressed = true
 
 local act = wezterm.action
 
